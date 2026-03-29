@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Myche Engineering - Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Orbitron:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;}
+body{font-family:Poppins;background:#0b0f1a;color:white;line-height:1.6;}
+header{position:fixed;width:100%;top:0;background:rgba(0,0,0,0.7);backdrop-filter:blur(8px);z-index:1000;}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:18px 8%;}
+.logo{font-family:Cambria;font-size:20px;letter-spacing:2px;}
+nav ul{display:flex;list-style:none;gap:28px;}
+nav ul li a{text-decoration:none;color:white;font-size:15px;transition:.3s;}
+nav ul li a:hover{color:#ff3c3c;}
+.hamburger{display:none;font-size:26px;cursor:pointer;}
+section{padding:90px 8%;}
+.section-title{text-align:center;font-family:cambria;font-size:36px;margin-bottom:40px;}
+.services-list h4{color:#ff3c3c;margin:10px 0;}
+.services-list ul{list-style:disc;padding-left:20px;margin-bottom:20px;}
+.services-list ul li{margin-bottom:6px;font-size:14px;}
+
+/* GALLERY / SLIDER */
+.slider{position:relative;width:80%;max-width:300px;margin:50px auto;overflow:hidden;border-radius:30px;background:#111827;}
+.slides{display:flex;transition:0.5s;}
+.slides img{width:83%;border-radius:30px;cursor:pointer;user-select:none;}
+.slider-btn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,0.5);border:none;color:white;font-size:30px;padding:10px 15px;border-radius:50%;cursor:pointer;transition:.3s;}
+.slider-btn:hover{background:rgba(255,60,60,0.7);}
+.prev{left:15px;}
+.next{right:15px;}
+
+/* CONTACT BUTTONS */
+.contact-buttons{display:flex;justify-content:center;gap:20px;margin-top:50px;}
+.contact-buttons button{padding:14px 28px;border:none;border-radius:30px;font-weight:600;cursor:pointer;transition:.3s;color:white;}
+.contact-buttons .call{background:green;}
+.contact-buttons .whatsapp{background:#25d366;}
+.contact-buttons .email{background:#ff1e1e;}
+.contact-buttons .facebook{background:#3b5998;}
+.contact-buttons button:hover{opacity:.8;}
+
+/* FOOTER */
+footer{background:#05070d;padding:60px 8%;text-align:center;}
+.social{margin:20px 0;}
+.social a{color:white;font-size:22px;margin:0 10px;}
+.social a:hover{color:#ff3c3c;}
+
+/* MOBILE */
+@media(max-width:900px){
+nav ul{position:absolute;top:70px;left:0;width:100%;background:black;flex-direction:column;align-items:center;display:none;}
+nav ul.show{display:flex;}
+.hamburger{display:block;}
+.section-title{font-size:28px;}
+.contact-buttons{flex-direction:column;}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="nav">
+<div class="logo">MYCHE ENGINEERING</div>
+<nav>
+<ul id="menu">
+<li><a href="#services">What We Do</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">FAQ</a></li>
+</ul>
+</nav>
+<div class="hamburger" onclick="toggleMenu()">☰</div>
+</div>
+</header>
+
+<section id="services">
+<h2 class="section-title">What We Do</h2>
+<div class="services-list">
+<h4>Power Grid Systems</h4>
+<ul>
+<img src="1.jpg" alt="Services Image" style="width:100%;border-radius:10px;margin:30px 0;">
+<li>Design and construction of 33/11kV Grid Power Substations</li>
+<li>Design and construction of 11/0.4kV Grid Distribution substations</li>
+<li>Station gantry assemblies</li>
+<li>HV Outdoor breakers</li>
+<li>HV indoor control panels</li>
+<li>HV & LV metering systems</li>
+<li>Check meters (Post-paid & Prepaid)</li>
+<li>Station Earthing</li>
+<li>Lines & Cablings</li>
+<li>Galvanized Tower structure and erection</li>
+<li>Sales of transformers</li>
+<li>Auto Recloser</li>
+<li>RMU (Ring Main Unit)</li>
+<li>Developed infrastructure and layout of switch yards and 132kV bays</li>
+<li>Completed Feeder radiations</li>
+</ul>
+
+
+<h4>Off-Grid Solutions</h4>
+<ul>
+<img src="2 (17).jpeg" alt="Services Image" style="width:100%;border-radius:10px;margin:30px 0;">
+<li>Off-grid ESS power solutions (single-phase and three-phase)</li>
+<li>Solar system installation</li>
+<li>Hybrid photovoltaics & storage systems</li>
+<li>Outdoor inverters</li>
+<li>Sales of PV panels</li>
+<li>Sales of Lithium batteries and inverters</li>
+<li>Energy Audit and management</li>
+<li>Industrial & domestic electrical installation and wiring</li>
+<li>Street lighting</li>
+</ul>
+
+<h4>Consultancies</h4>
+<ul>
+<img src="4.jpg" alt="Services Image" style="width:100%;border-radius:10px;margin:30px 0;">
+<li>Administration and project management consultation</li>
+<li>Trainings on power systems and renewable energy solutions</li>
+</ul>
+</div>
+</section>
+
+<section id="gallery">
+<h2 class="section-title">OUR WORKS</h2>
+<div class="slider" id="slider">
+<div class="slides">
+<img src="2.jpeg" alt="Project 1">
+<img src="2 (36).jpeg" alt="Project 2">
+<img src="8.jpeg" alt="Project 3">
+<img src="2 (38).jpeg" alt="Project 4">
+<img src="2 (17).jpeg" alt="Project 5">
+<img src="2 (40).jpeg" alt="Project 6">
+<img src="10.jpeg" alt="Project 7">
+</div>
+<button class="slider-btn prev" onclick="prevSlide()">‹</button>
+<button class="slider-btn next" onclick="nextSlide()">›</button>
+</div>
+</section>
+
+<section id="Reach">
+<h2 class="section-title">Our Reach</h2>
+<div>
+<p>Registered contractor with major DISCO companies in Nigeria and IPP private power facilities. We operate across Nigeria and the diaspora, delivering expert solutions wherever needed.</p>
+</div>
+
+<section id="contact">
+<h2 class="section-title">FAQ</h2>
+<H3>DIGITAL ANSWERS</H3>
+<div class="contact-buttons">
+<a href="tel:08024644447"><button class="call">Call</button></a>
+<a href="https://wa.link/pe1ymz"><button class="whatsapp">WhatsApp</button></a>
+<a href="mailto:mycheengineering@gmail.com"><button class="email">Email</button></a>
+<a href="https://www.facebook.com/share/1P1kKL4wiD/"><button class="facebook">Facebook</button></a>
+<br>
+<br>
+<h3>OFFLINE ANSWERS</h3>
+<h3>
+<b>Office address:</b>
+<br> 
+6th floor 
+17/19 Oshoppey Plaza,
+Allen avenue,
+Ikeja Lagos.</h3>
+</div>
+</section>
+
+<footer>
+<h3>Myche Engineering Services Ltd.</h3>
+<div class="social">
+<a href="https://www.facebook.com/share/1P1kKL4wiD/"><i class="fab fa-facebook"></i></a>
+<a href="https://wa.link/pe1ymz"><i class="fab fa-whatsapp"></i></a>
+<a href="#"><i class="fab fa-linkedin"></i></a>
+<a href="https://www.instagram.com/mycheengineering?igsh=MXVldW02bmNnMG1teQ=="><i class="fab fa-instagram"></i></a>
+<a href="https://youtube.com/@mycheengineering?si=xvwYedimVidlAGOb"><i class="fab fa-youtube"></i></a>
+</div>
+<p>© 2026 Myche Engineering Services Ltd.</p>
+</footer>
+
+<script>
+function toggleMenu(){document.getElementById("menu").classList.toggle("show");}
+
+// Slider functionality
+let slider=document.querySelector('.slides');
+let images=document.querySelectorAll('.slides img');
+let currentIndex=0;
+let autoSlide=true;
+let intervalTime=4000; // 4 seconds
+
+function showSlide(index){
+slider.style.transform=`translateX(-${index*80}%)`;
+}
+
+function nextSlide(){
+currentIndex=(currentIndex+1)%images.length;
+showSlide(currentIndex);
+}
+
+function prevSlide(){
+currentIndex=(currentIndex-1+images.length)%images.length;
+showSlide(currentIndex);
+}
+
+// Auto change slides
+let slideInterval=setInterval(()=>{if(autoSlide) nextSlide();},intervalTime);
+
+// Pause on click
+slider.addEventListener('click',()=>{autoSlide=!autoSlide;})
+</script>
+
+</body>
+</html>
